@@ -6,3 +6,6 @@
 
 <H1>SIMULATION RESULT</H1>
 <img width="1920" height="966" alt="Screenshot (195)" src="https://github.com/user-attachments/assets/b54f99e1-7368-4175-b502-1a9e38d72488" />
+
+<H1>TRANSCRIPT RESULT</H1>
+<img width="1920" height="498" alt="Screenshot (209)" src="https://github.com/user-attachments/assets/b5a6d1b6-2665-4254-a240-21d9ccbc97a9" />
